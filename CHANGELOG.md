@@ -4,7 +4,19 @@
 
 <section class="release" id="unreleased">
 
-## Unreleased (2026-09-10)
+## Unreleased (2026-11-27)
+
+<section class="issues">
+
+### Closed Issues
+
+This release closes the following issue:
+
+[#16126](https://github.com/stdlib-js/stdlib/issues/16126)
+
+</section>
+
+<!-- /.issues -->
 
 <section class="commits">
 
@@ -12,6 +24,7 @@
 
 <details>
 
+-   [`0b96845`](https://github.com/stdlib-js/stdlib/commit/0b96845d12440c242a839c29206c056892a3500f) - **chore:** fix JavaScript lint errors [(#16841)](https://github.com/stdlib-js/stdlib/pull/16841) _(by UJJWAL RAJ, Athan Reines)_
 -   [`b72a90b`](https://github.com/stdlib-js/stdlib/commit/b72a90bca973631c8626289a4947054e6b9591a8) - **chore:** rename internal variable to `main` in two `string` packages [(#12009)](https://github.com/stdlib-js/stdlib/pull/12009) _(by Philipp Burckhardt)_
 
 </details>
@@ -24,9 +37,11 @@
 
 ### Contributors
 
-A total of 1 person contributed to this release. Thank you to this contributor:
+A total of 3 people contributed to this release. Thank you to the following contributors:
 
+-   Athan Reines
 -   Philipp Burckhardt
+-   UJJWAL RAJ
 
 </section>
 
